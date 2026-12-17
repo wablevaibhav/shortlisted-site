@@ -10,7 +10,7 @@
 <meta name="author" content="Vaibhav Wable">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234a82ff'/%3E%3Cstop offset='1' stop-color='%231b4fe0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='800' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#1d5cf0">
-<link rel="stylesheet" href="/theme.css"><script src="/theme.js"></script>
+<link rel="stylesheet" href="theme.css"><script src="theme.js"></script>
 <style>
   * { box-sizing:border-box; } html { scroll-padding-top:84px; } body { margin:0; font-size:17px; line-height:1.6; } .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
   .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:0 20px; border:0; color:#fff; font:inherit; font-size:16px; font-weight:650; text-decoration:none; white-space:nowrap; } .btn.lg { min-height:52px; padding:0 28px; font-size:17px; } .btn.sm { min-height:38px; padding:0 15px; font-size:15px; }
@@ -44,8 +44,8 @@
 </head>
 <body class="landing">
 <header><div class="wrap">
-  <a class="logo" href="/"><i>S</i>Shortlisted</a>
-  <nav aria-label="Sections"><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a></nav>
+  <a class="logo" href="./"><i>S</i>Shortlisted</a>
+  <nav aria-label="Sections"><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
   <div class="hr"><a class="btn sm" href="https://wa.me/918698066529?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20Shortlisted." target="_blank" rel="noopener">Get a demo</a></div>
 </div></header>
 
@@ -53,7 +53,7 @@
 <div class="hero"><div class="wrap">
   <h1>The jobs that fit you, ready to apply to.</h1>
   <p class="lead">Shortlisted reads job listings and scores each one against your resume. For the jobs you pick, it tailors your resume and drafts the mail. You press send.</p>
-  <div class="cta"><a class="btn lg" href="https://wa.me/918698066529?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20Shortlisted." target="_blank" rel="noopener">Get a demo on WhatsApp</a><a class="btn ghost lg" href="/how-it-works">See how it works</a></div>
+  <div class="cta"><a class="btn lg" href="https://wa.me/918698066529?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20Shortlisted." target="_blank" rel="noopener">Get a demo on WhatsApp</a><a class="btn ghost lg" href="#how">See how it works</a></div>
   <p class="fine">₹99 per month. No auto-renewal. Want to see it first? <a href="https://wa.me/918698066529?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20Shortlisted." target="_blank" rel="noopener">Ask for a demo on WhatsApp</a></p>
   <div class="win" role="img" aria-label="Example of the dashboard: a list of matched jobs with scores, and one job open showing which skills match">
     <div class="wl"><div class="wh">To apply<span>Best match first</span></div>
@@ -101,7 +101,7 @@
 <section id="faq" class="alt"><div class="wrap cols"><h2>Questions</h2><div>
   <details><summary>Does it apply or send mails for me?</summary><p>No. It prepares everything. You open the job or the Gmail draft, check it and send it yourself.</p></details>
   <details><summary>Will it invent things on my resume?</summary><p>No. It only reorders and rewords what is already there, and removes any number or skill that is not. It also lists the gaps so you can prepare for them.</p></details>
-  <details><summary>What happens to my resume and data?</summary><p>Your jobs, resume and applications are visible only in your account. Your resume text is sent to an AI model provider to read, score and tailor it. It is not sold, and you can delete your account and data from Profile and settings. See the <a href="/privacy">privacy page</a>.</p></details>
+  <details><summary>What happens to my resume and data?</summary><p>Your jobs, resume and applications are visible only in your account. Your resume text is sent to an AI model provider to read, score and tailor it. It is not sold, and you can delete your account and data from Profile and settings. See the <a href="privacy.html">privacy page</a>.</p></details>
   <details><summary>How are Naukri, Indeed, Shine and Hirist searched?</summary><p>Those sites block plain scripts, so a small Chrome extension opens each search as a background tab in your own Chrome and reads the listings. It never types a password, and it stops if a site shows a captcha. Without the extension, the search still covers LinkedIn, the remote boards and company pages.</p></details>
   <details><summary>Why does a job have no mail?</summary><p>Many large companies publish no hiring address. For those, apply on the posting.</p></details>
   <details><summary>Does it work outside India?</summary><p>The search uses the places in your profile, and the remote boards are open worldwide. It was built and tested for India first, so results elsewhere may vary.</p></details>
@@ -112,20 +112,13 @@
 </main>
 
 <footer><div class="wrap"><div><p>Made by <b>Vaibhav Wable</b></p><p>© <span id="yr"></span> Shortlisted. Not affiliated with any job board.</p></div>
-  <nav aria-label="Footer"><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/privacy">Privacy and terms</a><a href="https://wa.me/918698066529?text=Hi%2C%20I%20want%20to%20know%20more%20about%20Shortlisted." target="_blank" rel="noopener">WhatsApp</a></nav></div></footer>
+  <nav aria-label="Footer"><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy and terms</a><a href="https://wa.me/918698066529?text=Hi%2C%20I%20want%20to%20know%20more%20about%20Shortlisted." target="_blank" rel="noopener">WhatsApp</a></nav></div></footer>
 
 <a class="wafab" href="https://wa.me/918698066529?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20Shortlisted." target="_blank" rel="noopener" aria-label="Get a demo on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1 1.7-.9 2.7.2 1 .7 1.9 1.3 2.7 1.1 1.4 2.5 2.6 4.1 3.2 1.5.5 2.1.6 2.9.5.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>Get a demo</a>
 
 <script>
 document.getElementById("yr").textContent = new Date().getFullYear();
 document.querySelectorAll(".buy ul li").forEach(li => li.insertAdjacentHTML("afterbegin", '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'));
-/* sections have plain addresses (/pricing, /faq); old #links are tidied into them */
-const SEC = {"/how-it-works": "how", "/features": "features", "/pricing": "pricing", "/faq": "faq"};
-const show = smooth => { const id = SEC[location.pathname]; id ? document.getElementById(id).scrollIntoView({behavior: smooth ? "smooth" : "instant"}) : scrollTo({top: 0, behavior: smooth ? "smooth" : "instant"}); };
-document.addEventListener("click", e => { const a = e.target.closest("a"), p = a && a.getAttribute("href"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || !(SEC[p] || p === "/")) return; e.preventDefault(); if (location.pathname !== p) history.pushState(null, "", p); show(!matchMedia("(prefers-reduced-motion:reduce)").matches); });
-addEventListener("popstate", () => show(false));
-const tidy = () => { const old = Object.keys(SEC).find(k => "#" + SEC[k] === location.hash); if (old) history.replaceState(null, "", old); if (SEC[location.pathname]) show(false); };
-addEventListener("hashchange", tidy); tidy();
 </script>
 </body>
 </html>
